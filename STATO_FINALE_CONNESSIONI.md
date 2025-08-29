@@ -32,8 +32,8 @@
 **Stato:** Pronto, servono credenziali WhatsApp Business API
 
 ### 🤖 **AI SERVICES - CONFIGURATI**
-- ✅ **Gemini API:** Key configurata (AIzaSyDnYoZU30Yxitc2w48ylwq6RqGUs2U-iio)
-- ✅ **Claude API:** Key configurata (sk-ant-api03-OZyGIxYggqIMKHXK-XmoDKH26kd6XLf5DxLJM84q_Svh_K7-)
+- ✅ **Gemini API:** Key configurata (***RIMOSSA PER SICUREZZA***)
+- ✅ **Claude API:** Key configurata (***RIMOSSA PER SICUREZZA***)
 - ✅ **Status:** Mostrati come "ready" nell'app
 
 ## 🔧 **COSA PUOI FARE SUBITO**
