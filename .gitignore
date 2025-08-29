@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+data/*.db
+config/credentials/
+*.log
+.DS_Store
+.wwebjs_auth/
+.wwebjs_cache/
+functions/node_modules/

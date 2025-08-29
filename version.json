@@ -1,0 +1,22 @@
+{
+  "version": "1.5.0",
+  "buildDate": "2025-08-28",
+  "features": [
+    "WhatsApp Business API real connections",
+    "Gmail OAuth real integration", 
+    "Real message sending/receiving",
+    "Trello integration",
+    "Truecaller missed calls",
+    "AI Agents (Classification, Sentiment, Tasks, AutoReply, Suggestions)",
+    "Manual agent processing",
+    "Console log capture",
+    "Conversation grouping",
+    "Firebase deployment ready",
+    "Firebase Functions backend with REAL APIs",
+    "WhatsApp Business API instead of Web.js",
+    "Gmail OAuth flow with real sending",
+    "Mobile responsive design",
+    "Touch-friendly interface",
+    "Dynamic viewport height support"
+  ]
+}
